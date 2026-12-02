@@ -1,7 +1,7 @@
 <a href="https://sjrengifo.github.io">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-    <img src="banner-light.svg" alt="Samuel Rengifo — Software & Telematics Engineering, Universidad ICESI" width="100%">
+    <img src="banner-light.svg" alt="Samuel Rengifo — Systems & Telematics Engineering, Universidad ICESI" width="100%">
   </picture>
 </a>
 
@@ -14,7 +14,7 @@
 
 ### Hi, I'm Samuel 👋
 
-I'm a Colombian student pursuing a **double degree in Software Engineering and Telematics Engineering** at Universidad ICESI, in Cali.
+I'm a Colombian student pursuing a **double degree in Systems Engineering and Telematics Engineering** at Universidad ICESI, in Cali.
 
 On one side I build full-stack products: Spring Boot and NestJS backends, React and Flutter clients, cloud deployments. On the other, I set up the networks they run on: 5G cores, VLANs, IPv6, DNS, firewalls and IoT pipelines. I'm most interested in the point where the two meet, when data leaves a sensor, crosses a network and becomes a decision on a screen.
 
